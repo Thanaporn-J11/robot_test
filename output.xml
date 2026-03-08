@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-03-08T11:40:42.698388" rpa="false" schemaversion="5">
+<suite id="s1" name="Cart Tests" source="C:\robot_test\cart_tests">
+<suite id="s1-s1" name="Add To Cart" source="C:\robot_test\cart_tests\add_to_cart.robot">
+<test id="s1-s1-t1" name="Add Product To Cart" line="10">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-08T11:40:42.857409" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-08T11:40:42.857004" elapsed="1.635075"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-08T11:40:44.492980" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<arg>${USER}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-08T11:40:44.492527" elapsed="0.096478"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-08T11:40:44.589683" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${PASS}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-08T11:40:44.589394" elapsed="0.066402"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-08T11:40:44.656270" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-08T11:40:44.656091" elapsed="0.093868"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-08T11:40:44.750560" level="INFO">Clicking button 'id=add-to-cart-sauce-labs-backpack'.</msg>
+<arg>id=add-to-cart-sauce-labs-backpack</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-08T11:40:44.750355" elapsed="0.078278"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-08T11:40:44.829229" level="INFO">Clicking element 'class=shopping_cart_link'.</msg>
+<arg>class=shopping_cart_link</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-08T11:40:44.829043" elapsed="0.043296"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-03-08T11:40:44.884135" level="INFO">Current page contains text 'Sauce Labs Backpack'.</msg>
+<arg>Sauce Labs Backpack</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-03-08T11:40:44.872761" elapsed="0.011455"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-08T11:40:44.884552" elapsed="2.105586"/>
+</kw>
+<status status="PASS" start="2026-03-08T11:40:42.855779" elapsed="4.134732"/>
+</test>
+<status status="PASS" start="2026-03-08T11:40:42.722818" elapsed="4.268173"/>
+</suite>
+<status status="PASS" start="2026-03-08T11:40:42.699567" elapsed="4.292282"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Cart Tests" id="s1" pass="1" fail="0" skip="0">Cart Tests</stat>
+<stat name="Add To Cart" id="s1-s1" pass="1" fail="0" skip="0">Cart Tests.Add To Cart</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
